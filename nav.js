@@ -6,9 +6,10 @@ document.head.appendChild(link);
 
 // 导航结构（可折叠）
 const navHTML = `
-<button class="nav-toggle" id="navToggle">☰</button>
+<button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
 <div class="side-nav collapsed" id="sideMenu">
   <a href="https://hgao-cv.github.io/Research-portal/">🏠 Home</a>
+  <a href="https://ambitious-idiot.github.io/driveel-project/">DriveEL</a>
   <a href="https://hgao-cv.github.io/VADv2/">VADv2</a>
   <a href="https://hgao-cv.github.io/RAD/">RAD</a>
   <a href="https://hgao-cv.github.io/RAD-2/">RAD-2</a>
@@ -23,6 +24,7 @@ const toggleBtn = document.getElementById('navToggle');
 const sideMenu = document.getElementById('sideMenu');
 
 toggleBtn.addEventListener('click', () => {
-  sideMenu.classList.toggle('collapsed');
+  const collapsed = sideMenu.classList.toggle('collapsed');
   toggleBtn.classList.toggle('expanded');
+  toggleBtn.setAttribute('aria-expanded', String(!collapsed));
 });

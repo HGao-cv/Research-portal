@@ -24,6 +24,7 @@
     <div class="nav-links">
       <a href="#about">About</a>
       <a href="#research">Research</a>
+      <a href="#news">News</a>
       <a href="#experience">Experience</a>
     </div>
     <a class="nav-contact" href="mailto:g_hao@hust.edu.cn">Contact</a>
@@ -55,25 +56,10 @@
     </div>
   </section>
 
-  <section class="news shell" aria-labelledby="news-title">
-    <div class="news-head">
-      <h2 id="news-title">News</h2>
-      <span class="eyebrow">Latest updates</span>
-    </div>
-    <ul>
-      <li><time datetime="2026-12">2026.12</time><span><strong>DriveEL: Learning to Drive from Experience</strong> is released on <a href="https://arxiv.org/abs/2612.01252" target="_blank" rel="noopener">arXiv</a>.</span></li>
-      <li><time datetime="2026">2026</time><span><strong>RAD-2</strong> is accepted to <em>IEEE TPAMI</em>.</span></li>
-      <li><time datetime="2026">2026</time><span><strong>VADv2</strong> is accepted to <em>ICLR 2026</em>.</span></li>
-      <li><time datetime="2026">2026</time><span><strong>Senna-2</strong> is released on <a href="https://arxiv.org/abs/2603.11219" target="_blank" rel="noopener">arXiv</a>.</span></li>
-      <li><time datetime="2025">2025</time><span><strong>RAD</strong> is accepted to <em>NeurIPS 2025</em>.</span></li>
-    </ul>
-  </section>
-
   <section id="research" class="research" aria-labelledby="research-title">
     <div class="shell">
       <div class="research-head">
         <h2 id="research-title">Selected Publications</h2>
-        <p>First-author papers &middot; end-to-end driving and closed-loop reinforcement learning</p>
       </div>
 
       <div class="papers">
@@ -84,13 +70,15 @@
             <img src="https://hgao-cv.github.io/RAD-2/static/images/rad2-framev2.png" alt="RAD-2 generator-discriminator framework" width="4027" height="1453" loading="lazy">
           </div>
           <div class="paper-body">
+            <p class="paper-eyebrow">Generative Planning with Reinforcement Learning</p>
             <h3 class="paper-title">RAD-2: Scaling Reinforcement Learning in a Generator-Discriminator Framework</h3>
             <p class="paper-authors"><strong>Hao Gao</strong>, Shaoyu Chen, Yifan Zhu, Yuehao Song, Wenyu Liu, Qian Zhang, Xinggang Wang</p>
+            <p class="paper-venue">IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2026</p>
             <p class="paper-desc">A generator-discriminator framework for motion planning that couples diffusion-based trajectory generation with reinforcement learning, improving training stability and closed-loop performance.</p>
-            <div class="paper-links">
-              <a href="https://arxiv.org/abs/2604.15308" target="_blank" rel="noopener">Paper</a>
-              <a href="https://hgao-cv.github.io/RAD-2/" target="_blank" rel="noopener">Project Page</a>
-            </div>
+            <p class="paper-links">
+              <a class="paper-link" href="https://arxiv.org/abs/2604.15308" target="_blank" rel="noopener">Paper</a>
+              <a class="paper-link" href="https://hgao-cv.github.io/RAD-2/" target="_blank" rel="noopener">Project Page</a>
+            </p>
           </div>
         </article>
 
@@ -100,14 +88,16 @@
             <img src="https://hgao-cv.github.io/RAD/static/images/framework.png" alt="RAD 3DGS-based reinforcement learning framework" width="1499" height="782" loading="lazy">
           </div>
           <div class="paper-body">
+            <p class="paper-eyebrow">Closed-Loop RL with 3D Gaussian Splatting</p>
             <h3 class="paper-title">RAD: Training an End-to-End Driving Policy via Large-Scale 3DGS-based Reinforcement Learning</h3>
             <p class="paper-authors"><strong>Hao Gao</strong>, Shaoyu Chen, Bo Jiang, Bencheng Liao, Yiang Shi, Xiaoyang Guo, Yuechuan Pu, Haoran Yin, Xiangyu Li, Xinbang Zhang, Ying Zhang, Wenyu Liu, Qian Zhang, Xinggang Wang</p>
+            <p class="paper-venue">Advances in Neural Information Processing Systems (NeurIPS), 2025</p>
             <p class="paper-desc">A high-fidelity closed-loop simulator built on 3D Gaussian Splatting, used to train an end-to-end driving policy with reinforcement learning at scale.</p>
-            <div class="paper-links">
-              <a href="https://arxiv.org/abs/2502.13144" target="_blank" rel="noopener">Paper</a>
-              <a href="https://hgao-cv.github.io/RAD/" target="_blank" rel="noopener">Project Page</a>
-              <a href="https://github.com/hustvl/RAD" target="_blank" rel="noopener">Code</a>
-            </div>
+            <p class="paper-links">
+              <a class="paper-link" href="https://arxiv.org/abs/2502.13144" target="_blank" rel="noopener">Paper</a>
+              <a class="paper-link" href="https://hgao-cv.github.io/RAD/" target="_blank" rel="noopener">Project Page</a>
+              <a class="paper-link" href="https://github.com/hustvl/RAD" target="_blank" rel="noopener">Code</a>
+            </p>
           </div>
         </article>
 
@@ -137,6 +127,20 @@
         </ul>
       </div>
     </div>
+  </section>
+
+  <section id="news" class="news shell" aria-labelledby="news-title">
+    <div class="news-head">
+      <h2 id="news-title">News</h2>
+      <span class="eyebrow">Latest updates</span>
+    </div>
+    <ul>
+      <li><time datetime="2026-12">2026.12</time><span><strong>DriveEL: Learning to Drive from Experience</strong> is released on <a href="https://arxiv.org/abs/2612.01252" target="_blank" rel="noopener">arXiv</a>.</span></li>
+      <li><time datetime="2026">2026</time><span><strong>RAD-2</strong> is accepted to <em>IEEE TPAMI</em>.</span></li>
+      <li><time datetime="2026">2026</time><span><strong>VADv2</strong> is accepted to <em>ICLR 2026</em>.</span></li>
+      <li><time datetime="2026">2026</time><span><strong>Senna-2</strong> is released on <a href="https://arxiv.org/abs/2603.11219" target="_blank" rel="noopener">arXiv</a>.</span></li>
+      <li><time datetime="2025">2025</time><span><strong>RAD</strong> is accepted to <em>NeurIPS 2025</em>.</span></li>
+    </ul>
   </section>
 
   <section id="experience" class="experience shell" aria-labelledby="exp-title">

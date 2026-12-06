@@ -92,6 +92,7 @@ ul{padding:0;list-style:none}
 /* experience */
 .experience{padding:64px 0 72px}
 .experience h2{font-size:2rem;margin-bottom:34px}
+.experience .timeline + h2{margin-top:56px}
 .timeline{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px 28px;align-items:baseline}
 .timeline dt{color:var(--muted);font-size:.875rem;font-variant-numeric:tabular-nums}
 .timeline dd{margin:0 0 22px;font-size:1rem;color:#3a3a40;border-bottom:1px solid var(--line);padding-bottom:20px}

@@ -1,9 +1,12 @@
 name: Update Google Scholar stats
 
+# The scheduled refresh is paused: it needs a SERPAPI_API_KEY secret, which is
+# not configured yet. After adding the key in
+# Settings -> Secrets and variables -> Actions, uncomment the `schedule` block
+# below to refresh twice a week (UTC 03:17, Monday and Thursday).
 on:
-  schedule:
-    # 03:17 UTC every Monday and Thursday (one SerpAPI request per run)
-    - cron: '17 3 * * 1,4'
+  # schedule:
+  #   - cron: '17 3 * * 1,4'
   workflow_dispatch:
 
 permissions:
